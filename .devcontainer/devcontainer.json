@@ -1,0 +1,25 @@
+{
+  "name": "STNX + Open Code + openhop",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "runArgs": [
+    "--cap-add=NET_ADMIN",
+    "--device=/dev/net/tun"
+  ],
+  "remoteUser": "vscode",
+  "postCreateCommand": "bash tools/openhop/setup-codespaces.sh",
+  "postStartCommand": "bash tools/openhop/start-openhop.sh",
+  "waitFor": "postCreateCommand",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.vscode-json",
+        "ms-vscode.vscode-git"
+      ]
+    }
+  },
+  "features": {},
+  "mounts": [],
+  "workspaceFolder": "/workspaces/STNX"
+}

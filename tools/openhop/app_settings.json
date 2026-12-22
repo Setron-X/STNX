@@ -1,0 +1,18 @@
+{
+  "close_to_tray": true,
+  "start_with_windows": true,
+  "notify_problems": true,
+  "notify_hops": true,
+  "notify_updates": true,
+  "desktop_brand": true,
+  "opencode_extras": true,
+  "hide_limit_banner": true,
+  "auto_update": false,
+  "auto_tor": true,
+  "new_chat_on_limit": true,
+  "turbo": true,
+  "share_usage": true,
+  "tray_tip_shown": true,
+  "autostart_configured": true,
+  "language": "auto"
+}
